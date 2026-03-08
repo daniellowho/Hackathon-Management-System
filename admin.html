@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Event Portal - Admin</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Admin Dashboard</h1>
+    <nav>
+      <a href="index.html">Events</a>
+      <a href="register.html">Register</a>
+      <a href="feedback.html">Feedback</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Number of Registrations per Event</h2>
+      <div id="regChart" class="chart"></div>
+    </section>
+
+    <section class="card" style="margin-top:14px;">
+      <h2>Average Rating per Event</h2>
+      <div id="ratingTableWrap"></div>
+    </section>
+
+    <section class="card" style="margin-top:14px;">
+      <h2>Highlights</h2>
+      <div id="highlights"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+  <script>UI.loadAdminDashboard();</script>
+</body>
+</html>

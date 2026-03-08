@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Event Portal - Register</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Registration</h1>
+    <nav>
+      <a href="index.html">Events</a>
+      <a href="register.html">Register</a>
+      <a href="feedback.html">Feedback</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <form id="regForm" class="card">
+      <h2>Register for an Event</h2>
+
+      <label>Event ID
+        <input type="number" id="event_id" required />
+      </label>
+
+      <label>Student Name
+        <input type="text" id="name" required maxlength="120" />
+      </label>
+
+      <label>Roll Number
+        <input type="text" id="roll_number" required maxlength="30" />
+      </label>
+
+      <label>Email
+        <input type="email" id="email" required maxlength="120" />
+      </label>
+
+      <label>Department
+        <input type="text" id="department" required maxlength="80" />
+      </label>
+
+      <button class="btn" type="submit">Submit</button>
+      <p id="regError" class="error"></p>
+    </form>
+
+    <section id="regConfirmation" class="card hidden"></section>
+  </main>
+
+  <script src="app.js"></script>
+  <script>UI.initRegistrationForm();</script>
+</body>
+</html>

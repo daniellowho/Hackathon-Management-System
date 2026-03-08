@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Event Portal - Events</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>College Events</h1>
+    <nav>
+      <a href="index.html">Events</a>
+      <a href="register.html">Register</a>
+      <a href="feedback.html">Feedback</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <label for="category">Category:</label>
+      <select id="category">
+        <option value="ALL">All</option>
+        <option value="Technical">Technical</option>
+        <option value="Cultural">Cultural</option>
+        <option value="AI">AI</option>
+      </select>
+    </section>
+
+    <section id="eventsGrid" class="grid"></section>
+  </main>
+
+  <script src="app.js"></script>
+  <script>UI.loadIndex();</script>
+</body>
+</html>
